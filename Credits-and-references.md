@@ -1,6 +1,6 @@
 # References
 
-If you use IGM in publications, make sure to cite the code and emulator versions/references you use, as well as the following [paper](https://www.doi.org/10.1017/jog.2021.120).
+If you use IGM in publications, make sure to cite one of the following papers and the code version you used.
 
 	@article{IGM,
 	  author       = "Jouvet, Guillaume and Cordonnier, Guillaume and Kim, Byungsoo and Lüthi, Martin and Vieli, Andreas and Aschwanden, Andy",  
