@@ -10,6 +10,10 @@ There were major change with the former IGM released before August 2023,
 
 - Each modules have a series of function. The most important are params_XXX(parser), init_XXX(params,state) and pdate_XXX(params,state), which provide the parameters, initialize and update the quantity XXX within the time iteration. 
 
+- former geology.nc and observation.nc are now merged into input.nc
+
+- formr output ex.nc file is now called output.nc, while ts.nc is called now output_ts.nc
+
 By default, IGM implements the Physics Informed Deep Learning emulators, but the former emulator can still used provided:
 
 - calling module iceflow_v1 instead os iceflow
