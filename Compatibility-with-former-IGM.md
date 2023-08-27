@@ -12,7 +12,16 @@ There were major change with the former IGM released before August 2023,
 
 - former geology.nc and observation.nc are now merged into input.nc
 
-- formr output ex.nc file is now called output.nc, while ts.nc is called now output_ts.nc
+- former output ex.nc file is now called output.nc, while ts.nc is called now output_ts.nc
+
+- rename following parameters:
+
+      RGI      ->       RGI-ID
+      resample ->       coarsen
+      tstart   ->       time_start
+      tend     ->       time_end
+      tsave    ->       time_save
+      dtmax    ->       time_step_max
 
 By default, IGM implements the Physics Informed Deep Learning emulators, but the former emulator can still used provided:
 
