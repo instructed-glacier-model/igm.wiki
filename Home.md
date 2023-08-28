@@ -10,7 +10,7 @@ If
 
 <!-- If you are unfamiliar with python, you can do that with online [Colab](https://colab.research.google.com/github/jouvetg/igm2/) notebooks. -->
 
-- First, [instal](https://github.com/jouvetg/igm2/wiki/1.-Installation) an igm python environment on your system and starting with [examples](https://github.com/jouvetg/igm2/wiki/2.-Examples).
+- First, [instal](https://github.com/jouvetg/igm2/wiki/1.-Installation) an igm python environment on your system and starting with [examples](https://github.com/jouvetg/igm2/wiki/2.-Examples--(quick-start)).
 
 - Then, 
 
