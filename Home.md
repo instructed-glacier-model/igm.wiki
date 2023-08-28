@@ -16,7 +16,7 @@ Running IGM consists of running a short python script `igm_run.py`, which is mad
 
 - Then, explore step-by-step the [IGM workflow](https://github.com/jouvetg/igm2/wiki/2.-Runing-IGM) with module list and parameter setting, and explore the [module documentation](https://github.com/jouvetg/igm2/wiki/4.-IGM-module-documentation).
 
-- Last, develop your own module
+- Last, understand the code and write your [own module](https://github.com/jouvetg/igm2/wiki/5.-Custom-modules-(coding)).
 
 
 
