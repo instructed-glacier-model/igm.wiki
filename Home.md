@@ -8,15 +8,15 @@ If
 
 # How to start
 
-<!-- If you are unfamiliar with python, you can do that with online [Colab](https://colab.research.google.com/github/jouvetg/igm2/) notebooks. -->
+<!-- If you are unfamiliar with python, you can do that with online [Colab](https://colab.research.google.com/github/jouvetg/igm/) notebooks. -->
 
 Running IGM consists of running a short python script `igm_run.py`, which is made of functions of the IGM python package. This documentation will help you to understand the parameters and, set-up your model by listing the modules you need, customize your own modules for your application.
 
-- First, [install](https://github.com/jouvetg/igm2/wiki/1.-Installation) an igm python environment on your system and starting with [examples](https://github.com/jouvetg/igm2/wiki/2.-Examples--(quick-start)).
+- First, [install](https://github.com/jouvetg/igm/wiki/1.-Installation) an igm python environment on your system and starting with [examples](https://github.com/jouvetg/igm/wiki/2.-Examples--(quick-start)).
 
-- Then, learn how to run [IGM](https://github.com/jouvetg/igm2/wiki/3.-Runing-IGM) with module list and parameter setting (without extra coding), and explore the [module documentation](https://github.com/jouvetg/igm2/wiki/4.-IGM-module-documentation).
+- Then, learn how to run [IGM](https://github.com/jouvetg/igm/wiki/3.-Runing-IGM) with module list and parameter setting (without extra coding), and explore the [module documentation](https://github.com/jouvetg/igm/wiki/4.-IGM-module-documentation).
 
-- Last, understand the code and write your [own module code](https://github.com/jouvetg/igm2/wiki/5.-Custom-modules-(coding)).
+- Last, understand the code and write your [own module code](https://github.com/jouvetg/igm/wiki/5.-Custom-modules-(coding)).
 
 
 
