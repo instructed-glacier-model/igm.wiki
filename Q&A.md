@@ -1,3 +1,7 @@
+* Ice is stuck on the border of the domain (no fluxes), what can I do?
+
+Set parameter exclude_borders_from_iceflow to True
+
 * I see some numerical artifacts (e.g. waves) occurring when modeling glacier evolution, what can I do?
 
 Reduce the CFL parameter
