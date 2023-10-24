@@ -13,7 +13,7 @@ If you use IGM in publications, make sure to cite one of the following papers an
 	}
 
 	@article{IGM-inv,
-	  author       = "Jouvet, G.",
+	  author       = "Jouvet, Guillaume",
 	  title        = "Inversion of a Stokes ice flow model emulated by deep learning",
 	  DOI          = "10.1017/jog.2022.41",
 	  journal      = "Journal of Glaciology",
@@ -23,11 +23,15 @@ If you use IGM in publications, make sure to cite one of the following papers an
 	}
 
 	@article{IGM-PINN,
-	  author       = "Jouvet, Guillaume and Cordonnier, Guillaume",
-	  title        = "Ice flow model emulator based on physics-informed deep learning",
-	  year         = "2023",
-	  publisher    = "EarthArXiv"
+  	  title={Ice-flow model emulator based on physics-informed deep learning},
+  	  author={Jouvet, Guillaume and Cordonnier, Guillaume},
+  	  journal={Journal of Glaciology},
+  	  pages={1--15},
+  	  year={2023},
+  	  publisher={Cambridge University Press},
+  	  doi={10.1017/jog.2023.73}
 	}
+ 
  
 # Acknowledgements
 

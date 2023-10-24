@@ -16,7 +16,7 @@ There were major change with the former IGM released before August 2023,
 
 - rename following parameters:
 
-      RGI      ->       RGI-ID
+      RGI      ->       oggm_RGI-ID
       resample ->       coarsen
       tstart   ->       time_start
       tend     ->       time_end
@@ -30,4 +30,10 @@ By default, IGM implements the Physics Informed Deep Learning emulators, but the
 - should you used the optimize module for iceflow_v1, then use the optimize_v1
 - should you used the particle module for iceflow_v1, then use the particle_v1
 
+- 23 oct 2023: there were major update of module and parameter name, use the script patch_reform_names.py to update your parameters or user-defined modules as follows:
 
+`bash
+python patch_reform_names.py params.json
+python patch_reform_names.py mymodule.py
+`
+which will produce a copy of the former (params_old.json, mymodule_old.py) and the new (reformed) ones  (params.json, mymodule.py), check the diff before using them.
