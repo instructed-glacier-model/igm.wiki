@@ -31,3 +31,4 @@ after a major update of the code done on Oct 24, 2023. Follow the following proc
               python patch_reform_names.py params.json 
               python patch_reform_names.py mymodule.py 
 ```
+- 7 nov 2023: The definition of the sliding coefficient was changed with the new rule : new_slidingco = old_slidingco^(-1/iflo_exp_weertman) , this is now described in the concept paper that way. I also changed the default sliding co accordingly (before was 10000, it is now ~ 0.045). In case you force init_slidingco in your parameter file with your own value, make sure to update this value : so you just need to replace iflo_init_slidingco=your_value by iflo_init_slidingco=yourvalue^(-1.0/3.0)  (usually iflo_exp_weertman=3). With the new definition, slidingco close to zero (like 0.1 to 0) means high basal sliding, higher values (1 is very high) means a lot of friction.
