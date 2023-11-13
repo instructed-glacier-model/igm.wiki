@@ -2,7 +2,6 @@
 IGM works fine on CPU for small computational domains (typically individual glaciers). In contrast, GPUs will be very advantageous to treat very large computational grids (typically large networks of glaciers) as IGM naturally takes further benefit from parallelism. 
 
 
-
 | Resolution                | Minimum computational ressource |
 | 0.25 K: 256 x 192 pixel   | CPU                             |
 | 1 K   : 1024 x 768 pixel  | laptop GPU    e.g., RTX A4000   |
