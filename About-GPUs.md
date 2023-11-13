@@ -3,6 +3,7 @@ IGM works fine on CPU for small computational domains (typically individual glac
 
 
 | Resolution                | Minimum computational ressource |
+| :------------------------ | ------------------------------- |
 | 0.25 K: 256 x 192 pixel   | CPU                             |
 | 1 K   : 1024 x 768 pixel  | laptop GPU    e.g., RTX A4000   |
 | 4 K   : 3840 x 2160 pixel | excellent GPU  e.g., RTX 4090   |
