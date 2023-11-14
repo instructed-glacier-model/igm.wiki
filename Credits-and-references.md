@@ -1,5 +1,7 @@
 # References
 
+There is currently an in-progress IGM [technical paper](https://github.com/jouvetg/igm/blob/main/technical-paper/paper.pdf) that will give you an overview of the physical components, modules, and capabilities of IGM.
+
 If you use IGM in publications, make sure to cite one of the following papers and the code version you used.
 
 	@article{IGM,
