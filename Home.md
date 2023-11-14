@@ -3,8 +3,8 @@
 
 - If you don't know anything about glacier processes, explore this great [website](https://www.antarcticglaciers.org/). If you don't know anything about glacier evolution modeling, you may watch first this [video](https://youtu.be/eJNIr_0zOyk), which gives some basics. 
 
-- **OS:** IGM was developed in a Linux environment but should be working on any systems. At the time of writing, IGM worked well on Linux and Windows OS, but issues were reported for the installation of TensorFlow on mac OS.
-If
+- **OS:** IGM was developed in a Linux environment but works on Windows and Mac with CPU. Windows user are recommended to use [WSL2](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) for using the GPU and the OGGM shop module. 
+
 - **Disclaimer:** IGM implements empirical physical laws, with an important amount of approximations (of any kind). Make sure to understand what you do, to explore key parameters, and interpret the results with care.
 
 # How to start
