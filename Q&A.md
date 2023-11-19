@@ -17,6 +17,4 @@ There are many ways to prepare NetCDF files (matlab, python, GIS tools, ...). Th
 
 * oggm_shop produces error on windows
 
-This is expected, OGGM is [not supported](https://github.com/OGGM/oggm/issues/870) on windows, however, 
- 
-tarfile library
+This is expected, OGGM is [not supported](https://github.com/OGGM/oggm/issues/870) on windows, however, modifying the tarfile.py file at line 2677 from name == member_name to name.replace(os.sep, '/') == member_name seems to fix the issue on Windows. Thanks Alexi Morin for proposing this workaround.
