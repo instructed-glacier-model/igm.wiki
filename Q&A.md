@@ -14,3 +14,9 @@ There are many ways to prepare NetCDF files (matlab, python, GIS tools, ...). Th
        ncks -v usurf file.nc file.nc               # this extracts the variable usurf from file.nc
        ncap2 -h -O -s 'thk=0*thk' file.nc file.nc  # this does operations on file.nc, here force zero thk
        ncrename -v apc,strflowctrl file.nc         # this renames varible apc to strflowctrl in file.nc
+
+* oggm_shop produces error on windows
+
+This is expected, OGGM is [not supported](https://github.com/OGGM/oggm/issues/870) on windows, however, 
+ 
+tarfile library
