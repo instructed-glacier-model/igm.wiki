@@ -1,6 +1,6 @@
 **The former IGM, which was hosted on this repo < 17/09/23, is accessible on [this page.](https://github.com/jouvetg/igm_old)**
 
-# v2.1.0 -> v2.2.1
+# v2.1.0 -> v2.1.1
 
 - If you have a custom module mymodule.py, you must change the name of function params_mymodule, initialize_mymodule, update_mymodule, finalize_mymodule to params, init, update, and finalize.
 
