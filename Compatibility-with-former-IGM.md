@@ -2,13 +2,11 @@
 
 # version 2.1.0 (13/11/2023) -> version 2.2.1 (1/2/2024)
 
-The most important changes are
-
-- modules were re-ordered into folders, fonctions params, initialize, update, finalize are now attributes, this means that if you have a custom module mymodule.py, you must change the name of function params_mymodule, initialize_mymodule, update_mymodule, finalize_mymodule to params, init, update, and finalize.
+- If you have a custom module mymodule.py, you must change the name of function params_mymodule, initialize_mymodule, update_mymodule, finalize_mymodule to params, init, update, and finalize.
 
 - working_dir parameter was removed
 
-- it is now possible to pass the paramter file as input in the comand line `igm_run --params params1.json`
+- it is now possible to pass the parameter file as input in the command line `igm_run --param_file params1.json`
 
 # Version 1 -> 2.1.0 (13/11/2023)
 
