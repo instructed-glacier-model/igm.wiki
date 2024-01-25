@@ -1,6 +1,6 @@
 **The former IGM, which was hosted on this repo < 17/09/23, is accessible on [this page.](https://github.com/jouvetg/igm_old)**
 
-# version 2.1.0 (13/11/2023) -> version 2.2.1 (1/2/2024)
+# v2.1.0 -> v2.2.1
 
 - If you have a custom module mymodule.py, you must change the name of function params_mymodule, initialize_mymodule, update_mymodule, finalize_mymodule to params, init, update, and finalize.
 
@@ -8,7 +8,7 @@
 
 - it is now possible to pass the parameter file as input in the command line `igm_run --param_file params1.json`
 
-# Version 1 -> 2.1.0 (13/11/2023)
+# v1 -> v2.1.0
 
 There were major change with the former IGM released before August 2023,
 
