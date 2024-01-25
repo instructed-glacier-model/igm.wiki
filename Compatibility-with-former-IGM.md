@@ -1,13 +1,20 @@
 **The former IGM, which was hosted on this repo < 17/09/23, is accessible on [this page.](https://github.com/jouvetg/igm_old)**
 
-# v 2.1.0 -> v 2.2.1
+# version 2.1.0 (13/11/2023) -> version 2.2.1 (1/2/2024)
 
+The most important changes are
 
-# Version 1 -> 2.1.0
+- modules were re-ordered into folders, fonctions params, initialize, update, finalize are now attributes, this means that if you have a custom module mymodule.py, you must change the name of function params_mymodule, initialize_mymodule, update_mymodule, finalize_mymodule to params, init, update, and finalize.
+
+- working_dir parameter was removed
+
+- it is now possible to pass the paramter file as input in the comand line `igm_run --params params1.json`
+
+# Version 1 -> 2.1.0 (13/11/2023)
 
 There were major change with the former IGM released before August 2023,
 
-- The all-in-one igm class was split into multiple indendent modules/files (functions) that may work independently
+- The all-in-one igm class was split into multiple independent modules/files (functions) that may work independently
 
 - igm is no longer a class, but a package with a number of functions
 
