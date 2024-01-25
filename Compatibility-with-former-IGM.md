@@ -1,5 +1,10 @@
 **The former IGM, which was hosted on this repo < 17/09/23, is accessible on [this page.](https://github.com/jouvetg/igm_old)**
 
+# v 2.1.0 -> v 2.2.1
+
+
+# Version 1 -> 2.1.0
+
 There were major change with the former IGM released before August 2023,
 
 - The all-in-one igm class was split into multiple indendent modules/files (functions) that may work independently
