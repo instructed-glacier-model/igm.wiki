@@ -1,4 +1,6 @@
 
+**WARNING : THIS DOCUMENTATION APPLIES TO IGM v2.X.X, go to https://igm-model.org for IGM v3.X.X documentation.**
+
 # Before to start
 
 - If you don't know anything about glacier processes, explore this great [website](https://www.antarcticglaciers.org/). If you don't know anything about glacier evolution modeling, you may watch first this [video](https://youtu.be/eJNIr_0zOyk), which gives some basics. 
