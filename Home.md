@@ -1,5 +1,5 @@
 
-**WARNING : THIS DOCUMENTATION APPLIES TO IGM v2.X.X, go to https://igm-model.org for IGM v3.X.X documentation.**
+**WARNING : THIS DOCUMENTATION APPLIES TO IGM v2.X.X, go to https://igm-model.org for IGM v3.X.X.**
 
 # Before to start
 
